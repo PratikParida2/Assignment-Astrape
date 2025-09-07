@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+a.active hr{
+    display: block;
+}
+@media (max-width:640px) {
+    a.active{
+        background-color: rgba(0, 0, 0, 0.56);
+        color:white;
+    }
+}
